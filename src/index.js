@@ -11,6 +11,7 @@
 //  This file only: (1) suppresses ResizeObserver noise,
 //  (2) restores session from localStorage, (3) renders the app.
 // ═══════════════════════════════════════════════════════════════════
+import './polyfills/findDOMNode';
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter as Router } from 'react-router-dom';
